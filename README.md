@@ -1,6 +1,6 @@
 # Jonathas Vaz Alves
 
-Desenvolvedor full-stack focado em construir aplicações web claras, confiáveis e fáceis de manter. Trabalho principalmente com Python, TypeScript, JavaScript e PostgreSQL.
+Formado em Análise e Desenvolvimento de Sistemas, estou me desenvolvendo como profissional full-stack e construindo aplicações web com Python, TypeScript, JavaScript e PostgreSQL.
 
 ## Projetos em destaque
 
@@ -18,13 +18,13 @@ Desenvolvedor full-stack focado em construir aplicações web claras, confiávei
 
 Valorizo código tipado, validação na fronteira da aplicação, consultas parametrizadas, testes automatizados, documentação objetiva e decisões técnicas explícitas.
 
-Estou aberto a oportunidades e conversas sobre desenvolvimento full-stack.
+Busco minha primeira oportunidade em TI e estou aberto a conversas sobre desenvolvimento full-stack.
 
 ---
 
 # Jonathas Vaz Alves
 
-Full-stack developer focused on building clear, reliable, and maintainable web applications. I work mainly with Python, TypeScript, JavaScript, and PostgreSQL.
+Systems Analysis and Development graduate, growing as a full-stack developer and building web applications with Python, TypeScript, JavaScript, and PostgreSQL.
 
 ## Featured projects
 
@@ -33,4 +33,4 @@ Full-stack developer focused on building clear, reliable, and maintainable web a
 
 ## Engineering principles
 
-Typed code, validation at application boundaries, parameterized queries, automated tests, concise documentation, and explicit technical decisions.
+Seeking my first opportunity in technology, with a focus on full-stack development. I value typed code, validation at application boundaries, parameterized queries, automated tests, concise documentation, and explicit technical decisions.
