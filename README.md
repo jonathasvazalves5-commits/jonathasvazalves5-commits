@@ -19,18 +19,3 @@ Formado em Análise e Desenvolvimento de Sistemas, estou me desenvolvendo como p
 Valorizo código tipado, validação na fronteira da aplicação, consultas parametrizadas, testes automatizados, documentação objetiva e decisões técnicas explícitas.
 
 Busco minha primeira oportunidade em TI e estou aberto a conversas sobre desenvolvimento full-stack.
-
----
-
-# Jonathas Vaz Alves
-
-Systems Analysis and Development graduate, growing as a full-stack developer and building web applications with Python, TypeScript, JavaScript, and PostgreSQL.
-
-## Featured projects
-
-- [Oficina Pro](https://github.com/jonathasvazalves5-commits/Of-cina-Mec-nica) — service orders, expenses, and business metrics for auto repair shops.
-- [FinTrack API](https://github.com/jonathasvazalves5-commits/fintrack-api) — a financial API with authentication, PostgreSQL, validation, and automated tests.
-
-## Engineering principles
-
-Seeking my first opportunity in technology, with a focus on full-stack development. I value typed code, validation at application boundaries, parameterized queries, automated tests, concise documentation, and explicit technical decisions.
